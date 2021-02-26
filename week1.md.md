@@ -2,7 +2,7 @@
 
 ## 超連結
 
-[<DOCTYPE html>
+`<DOCTYPE html>
 <html>
 <body>
 
@@ -12,7 +12,7 @@
 <a href="https://www.w3schools.com">This is a link</a>
 
 </body>
-</html>]
+</html>`
 
 ## [維基範例](https://zh.wikipedia.org/wiki/Markdown)
 ---

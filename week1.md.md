@@ -14,21 +14,8 @@
 </body>
 </html>
 ```
-<DOCTYPE html>
-<html>
-<body>
+## [維基範例](https://zh.wikipedia.org/wiki/Markdown
 
-<h2>HTML Links</h2>
-<p>HTML links are defined with the a tag:</p>
-
-<a href="https://www.w3schools.com">This is a link</a>
-
-</body>
-</html>
-
----
-## [維基範例](https://zh.wikipedia.org/wiki/Markdown)
----
 # 一级標題
 
 ## 二级標題

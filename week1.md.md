@@ -1,18 +1,8 @@
 # 第一週筆記
 
 ## 超連結
-<!DOCTYPE html>
-<html>
-<title>HTML Tutorial</title>
-<body>
 
-<h1>This is a heading</h1>
-<p>This is a paragraph.</p>
-
-</body>
-</html>
----
-<DOCTYPE html>
+[<DOCTYPE html>
 <html>
 <body>
 
@@ -22,7 +12,7 @@
 <a href="https://www.w3schools.com">This is a link</a>
 
 </body>
-</html>
+</html>]
 
 ## [維基範例](https://zh.wikipedia.org/wiki/Markdown)
 ---

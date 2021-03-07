@@ -1,7 +1,8 @@
 # 第二週筆記
 
 ## 課程練習
-```<!DOCTYPE html>
+```html
+<!DOCTYPE html>
 <html>
 <head>
 

@@ -74,3 +74,6 @@ p {border:2px dashed #ffaa00;}
 <h1>文字</h1>
 <p>文字</p>
 ```
+
+## 文字結構
+![文字](file:///C:/Users/pp720/Desktop/%E6%9C%AA%E5%91%BD%E5%90%8D.png)

@@ -1,6 +1,6 @@
 # 第二週筆記
 
-## 課程練習
+## 常用
 ```html
 <!DOCTYPE html>
 <html>

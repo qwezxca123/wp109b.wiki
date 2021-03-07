@@ -76,4 +76,7 @@ p {border:2px dashed #ffaa00;}
 ```
 
 ## 文字結構
-![文字](file:///C:/Users/pp720/Desktop/%E6%9C%AA%E5%91%BD%E5%90%8D.png)
+Margin
+Border 邊框
+Padding
+Content 文字

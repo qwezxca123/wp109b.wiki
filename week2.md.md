@@ -1,1 +1,21 @@
 # 第二週筆記
+
+## 課程練習
+```<!DOCTYPE html>
+<html>
+<head>
+
+<p style="color:red;">color<p/>
+<p style="color:#ff00ff;">color<p/>
+<h1 style="color:#abcdef;">color<h1/>
+<hr>
+<h1 style="font-size:15px;">size<h1/>
+<p style="font-size:15px;">size<p/>
+
+<body style="color:#faba22;">
+color try
+</body>
+
+<p style="color:#6611ff;font-size:60px">size and color<p/>
+</html>
+```

@@ -54,3 +54,14 @@
 
 </html>
 ```
+
+## 默認設置
+```html
+<style>
+body {background-color:gray;}
+h1 {font-size:66px;color:red;}
+p {border:2px dashed #ffaa00;}
+</style>
+<h1>12345</h1>
+<p>abcde</p>
+```

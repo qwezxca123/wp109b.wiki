@@ -1,22 +1,56 @@
 # 第二週筆記
 
 ## 課程練習
-```html
+```
 <!DOCTYPE html>
 <html>
 <head>
 
-<p style="color:red;">color<p/>
-<p style="color:#ff00ff;">color<p/>
-<h1 style="color:#abcdef;">color<h1/>
+<p style="color:red;">顏</p>
+
+<p style="color:#fbabff;">色</p>
+
+水平線
 <hr>
-<h1 style="font-size:15px;">size<h1/>
-<p style="font-size:15px;">size<p/>
 
-<body style="color:#faba22;background-color:#aaaaaa;">
-整體字及背景色
-</body>
+跳<br>行
 
-<p style="color:#6611ff;font-size:60px;background-color:#111111;">size and color and 背景色<p/>
+<p style="font-size:45px;">大</p>
+
+<p style="font-size:150%;">小</p>
+
+<p style="background-color:#abcdef;">背景色</p>
+
+<p style="font-family:標楷體;">字體</p>
+
+<p style="text-align:center;">置中</p>
+
+<pre>
+不  格
+  式  化
+</pre>
+
+<b>粗</b>
+<strong>體</strong>
+
+<i>斜</i>
+<em>體</em>
+
+<mark>螢光筆</mark>
+
+<del>刪除線</del>
+
+<ins>底線</ins>
+
+<sub>靠下</sub>
+
+<sup>靠上</sup>
+
+<bdo dir="rtl">西東的玩好</bdo><!--字反了過來(這不顯示)-->
+
+<p style="border:2px solid #990099;">邊框</p>
+<p style="border:2px dotted #999900;">點狀</p>
+<p style="border:2px dashed #ffaa00;">虛線</p>
+
 </html>
 ```

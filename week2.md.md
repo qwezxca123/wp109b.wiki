@@ -76,7 +76,7 @@ p {border:2px dashed #ffaa00;}
 ```
 
 ## 文字結構
-Margin
-Border 邊框
-Padding
-Content 文字
+Margin<br>
+Border 邊框<br>
+Padding<br>
+Content 文字<br>

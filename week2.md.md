@@ -13,10 +13,10 @@
 <h1 style="font-size:15px;">size<h1/>
 <p style="font-size:15px;">size<p/>
 
-<body style="color:#faba22;">
-color try
+<body style="color:#faba22;background-color:#aaaaaa;">
+整體字及背景色
 </body>
 
-<p style="color:#6611ff;font-size:60px">size and color<p/>
+<p style="color:#6611ff;font-size:60px;background-color:#111111;">size and color and 背景色<p/>
 </html>
 ```

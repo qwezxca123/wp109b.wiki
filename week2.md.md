@@ -55,13 +55,22 @@
 </html>
 ```
 
-## 默認設置
+## css默認設置
 ```html
 <style>
 body {background-color:gray;}
 h1 {font-size:66px;color:red;}
 p {border:2px dashed #ffaa00;}
 </style>
-<h1>12345</h1>
-<p>abcde</p>
+<h1>文字</h1>
+<p>文字</p>
+```
+
+## css連結檔案
+```html
+<head>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<h1>文字</h1>
+<p>文字</p>
 ```

@@ -82,10 +82,10 @@ Padding<br>
 Content 文字<br>
 
 ## Target
-<pre>_self - 直接切換
-_blank - 新分頁
-_parent - 切換母視窗
-_top - 最外層開新分頁</pre>
+_self - 直接切換<br>
+_blank - 新分頁<br>
+_parent - 切換母視窗<br>
+_top - 最外層開新分頁
 ```html
 <a href="https://www.w3schools.com/" target="_blank">Visit W3Schools!</a>
 ```

@@ -208,3 +208,40 @@ tr:nth-child(even) {
 </ol> 
 ```
 *有序列表
+
+## 區塊
+```html
+<div style="border: 1px solid black">Hello World</div>
+```
+*獨立行
+
+```html
+<span style="border: 1px solid black">Hello World</span>
+```
+*不換行
+
+## 輸入物件
+```html
+<input type="button">
+<input type="checkbox">
+<input type="color">
+<input type="date">
+<input type="datetime-local">
+<input type="email">
+<input type="file">
+<input type="hidden">
+<input type="image">
+<input type="month">
+<input type="number">
+<input type="password">
+<input type="radio">單選
+<input type="range">
+<input type="reset">
+<input type="search">
+<input type="submit">
+<input type="tel">
+<input type="text">
+<input type="time">
+<input type="url">網址
+<input type="week">
+```

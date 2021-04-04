@@ -188,6 +188,7 @@ border:邊線樣式
 tr:nth-child(even) {
   background-color: #dddddd;}
 ```
+
 *偶數列灰色
 
 ## List 列表

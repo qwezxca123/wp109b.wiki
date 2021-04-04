@@ -173,10 +173,10 @@ tr:nth-child(even) {
 </body>
 </html>
 ```
-
-<tr>:列
-<th>:標頭
-<td>:一般內容
+<pre>
+tr:列
+th:標頭
+td:一般內容
 font-family:字形
 border-collapse:邊界坍塌
 padding:內邊距

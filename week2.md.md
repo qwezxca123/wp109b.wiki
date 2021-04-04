@@ -74,6 +74,7 @@ p {border:2px dashed #ffaa00;}
 <h1>文字</h1>
 <p>文字</p>
 ```
+rel:表關聯檔案類型
 
 ## 文字結構
 Margin<br>

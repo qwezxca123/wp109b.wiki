@@ -91,4 +91,5 @@ _top - 最外層開新分頁
 ```
 ## 圖片
 ```html
-<img src="img_chania.jpg" alt="Flowers in Chania" width="460" height="345">```
+<img src="img_chania.jpg" alt="Flowers in Chania" width="460" height="345">
+```

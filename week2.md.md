@@ -183,6 +183,7 @@ padding:內邊距
 text-align:對齊(欲設置中)
 border:邊線樣式
 </pre>
+
 ```html
 tr:nth-child(even) {
   background-color: #dddddd;}

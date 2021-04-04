@@ -173,7 +173,7 @@ tr:nth-child(even) {
 </body>
 </html>
 ```
-
+<pre>
 <tr>:列
 <th>:標頭
 <td>:一般內容
@@ -182,7 +182,7 @@ border-collapse:邊界坍塌
 padding:內邊距
 text-align:對齊(欲設置中)
 border:邊線樣式
-
+</pre>
 
 ```html
 tr:nth-child(even) {

@@ -92,4 +92,18 @@ _top - 最外層開新分頁
 ## 圖片
 ```html
 <img src="img_chania.jpg" alt="Flowers in Chania" width="460" height="345">
+<img src="img_girl.jpg" alt="Girl in a jacket" style="width:500px;height:600px;">
 ```
+*兩種不同的大小給定方式<br>
+alt屬性:為找不到圖片連結時，顯示的說明
+
+```html
+<a href="default.asp">
+<img src="smiley.gif" alt="HTML tutorial" style="width:42px;height:42px;">
+</a>
+```
+圖片連結
+
+## Tables 表格
+
+

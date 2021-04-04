@@ -90,4 +90,4 @@ _top - 最外層開新分頁
 <a href="https://www.w3schools.com/" target="_blank">Visit W3Schools!</a>
 ```
 ## 圖片
-```html<img src="img_chania.jpg" alt="Flowers in Chania" width="460" height="345">```
+```html <img src="img_chania.jpg" alt="Flowers in Chania" width="460" height="345">```

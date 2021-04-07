@@ -41,6 +41,7 @@ p.abc{}
 <style>
 h1,p,.c,#a {}
 </style>
+```
 ## CSS使用方式
 * 外部
 ```html

@@ -108,3 +108,29 @@ div {
   background: rgba(0, 128, 0, 0.3) 
 }
 ```
+## 背景圖片
+```html
+body {
+  background-image: url("paper.gif");
+}
+```
+將body背景設為同資料夾中的paper.gif，預設為x及y軸重複以填滿背景<br>
+重複模式可更改，如:
+```html
+body {
+  background-image: url("paper.gif");
+  background-repeat: repeat-x;
+}
+```
+只在x軸重複<br>
+其他還有repeat-y,no-repeat<br>
+圖片位置可更改，如:
+```html
+body {
+  background-image: url("paper.gif");
+  background-repeat: no-repeat;
+  background-position: right top;
+}
+```
+圖片將出現在右上角
+

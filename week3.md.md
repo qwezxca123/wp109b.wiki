@@ -108,4 +108,3 @@ div {
   background: rgba(0, 128, 0, 0.3) 
 }
 ```
-<div style="background: rgba(0, 128, 0, 0.3)"> abc </div>

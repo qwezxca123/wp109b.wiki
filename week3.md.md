@@ -1,6 +1,6 @@
 # 第三週筆記
 # 階層式樣式表( CSS | Cascading Style Sheets )
-## 鎖定目標三種方式:
+## 目標選擇器:
 ```html
 <style>
 p{}
@@ -29,3 +29,10 @@ p.abc{}
 </style>
 ```
 鎖定```<p class="abc"></p>```
+## 通用選擇器
+```html
+<style>
+*{}
+</style>
+```
+將套用到所有元素上

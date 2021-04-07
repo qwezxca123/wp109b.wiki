@@ -4,13 +4,13 @@
 ```html
 <style>
 p{}
-<style>
+</style>
 ```
 鎖定所有```<p></p>```
 ```html
 <style>
 #p123{}
-<style>
+</style>
 ```
 鎖定擁有屬性 id="p123" 的個體
 ```html

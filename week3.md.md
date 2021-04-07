@@ -28,5 +28,5 @@ p{}
 p.abc{}
 </style>
 ```
-鎖定```html <p class="abc"></p>```
-```
+鎖定```html
+<p class="abc"></p>```

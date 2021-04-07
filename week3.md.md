@@ -133,4 +133,13 @@ body {
 }
 ```
 圖片將出現在右上角
-
+## 文字修飾(Decoration)
+text-decoration:<br>
+overline頂線<br>
+line-through刪除線(或中線)<br>
+underline底線<br>
+## 文字轉換(Transformation)
+text-transform:<br>
+uppercase轉大寫<br>
+lowercase轉小寫<br>
+capitalize字首轉大寫<br>

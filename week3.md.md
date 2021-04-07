@@ -1,24 +1,19 @@
 # 第三週筆記
 # 階層式樣式表( CSS | Cascading Style Sheets )
 ## 鎖定目標三種方式:
-1.
-```html
+*```html
 <style>
 p{}
 <style>
 ```
 鎖定所有```<p></p>```
-
-2.
-```html
+*```html
 <style>
 #p123{}
 <style>
 ```
 鎖定屬性中含 id="p123" 的唯一個體
-
-3.
-```html
+*```html
 <style>
 .p123{}
 </style>

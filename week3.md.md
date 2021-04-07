@@ -108,6 +108,4 @@ div {
   background: rgba(0, 128, 0, 0.3) 
 }
 ```
-div {
-  background: rgba(0, 128, 0, 0.3) /* Green background with 30% opacity */
-}
+<div style="background: rgba(0, 128, 0, 0.3)"> abc </div>

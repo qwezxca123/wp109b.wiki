@@ -29,7 +29,7 @@ p.abc{}
 </style>
 ```
 鎖定```<p class="abc"></p>```
-## 通用選擇器
+* 通用選擇器
 ```html
 <style>
 *{}

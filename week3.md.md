@@ -95,3 +95,19 @@ h1 {
 /* 限CSS中使用，CSS外應使用↓ */
 <!-- 這個 -->
 ```
+## 不透明度
+```html
+div {
+  background-color: green;
+  opacity: 0.3;
+}
+```
+會連同文字，若只想背景透明應使用↓
+```html
+div {
+  background: rgba(0, 128, 0, 0.3) 
+}
+```
+div {
+  background: rgba(0, 128, 0, 0.3) /* Green background with 30% opacity */
+}

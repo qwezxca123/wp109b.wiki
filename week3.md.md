@@ -7,7 +7,8 @@
 p{}
 <style>
 ```
-鎖定所有<p></p>
+鎖定所有<pre><p></p></pre>
+
 2.
 ```html
 <style>
@@ -15,6 +16,7 @@ p{}
 <style>
 ```
 鎖定屬性中含 id="p123" 的唯一個體
+
 3.
 ```html
 <style>

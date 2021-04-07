@@ -36,8 +36,56 @@ p.abc{}
 </style>
 ```
 將套用到所有元素上
-* 同時使用多個選擇器
+* 同時套用多個選擇器
 ```html
 <style>
 h1,p,.c,#a {}
 </style>
+## CSS使用方式
+* 外部
+```html
+<!DOCTYPE html>
+<html>
+<head>
+<link rel="stylesheet" href="mystyle.css">
+</head>
+<body>
+
+<h1>This is a heading</h1>
+<p>This is a paragraph.</p>
+
+</body>
+</html>
+```
+rel屬性為導入文件類型<br>
+mystyle.css為CSS檔案
+* 內部
+```html
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+body {
+  background-color: linen;
+}
+
+h1 {
+  color: maroon;
+  margin-left: 40px;
+}
+</style>
+</head>
+</html>
+```
+* 內聯
+```html
+<!DOCTYPE html>
+<html>
+<body>
+
+<h1 style="color:blue;text-align:center;">This is a heading</h1>
+<p style="color:red;">This is a paragraph.</p>
+
+</body>
+</html>
+```

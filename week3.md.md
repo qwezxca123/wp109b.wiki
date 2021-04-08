@@ -143,3 +143,11 @@ text-transform:<br>
 uppercase轉大寫<br>
 lowercase轉小寫<br>
 capitalize字首轉大寫<br>
+## 文字間距
+text-indent: 50px ;段落開頭留白<br>
+letter-spacing: 3px ;字元間距(空白也算字元)<br>
+line-height: 0.8;行距<br>
+ word-spacing: 10px;單字間距(優先於字元間距)<br>
+##文字陰影
+text-shadow: 2px 2px 5px red;參數為 x座標移動 y座標移動 陰影模糊 陰影顏色
+

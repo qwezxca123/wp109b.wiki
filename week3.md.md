@@ -148,6 +148,29 @@ text-indent: 50px ;段落開頭留白<br>
 letter-spacing: 3px ;字元間距(空白也算字元)<br>
 line-height: 0.8;行距<br>
  word-spacing: 10px;單字間距(優先於字元間距)<br>
-##文字陰影
+## 文字陰影
 text-shadow: 2px 2px 5px red;參數為 x座標移動 y座標移動 陰影模糊 陰影顏色
+## 連結樣式
+```html
+<style>
+/* 沒點過的連結 */
+a:link {
+  color: red;
+}
 
+/* 點過的連結 */
+a:visited {
+  color: green;
+}
+
+/* 游標在上時 */
+a:hover {
+  color: hotpink;
+}
+
+/* 點選時 */
+a:active {
+  color: blue;
+}
+</style>
+```

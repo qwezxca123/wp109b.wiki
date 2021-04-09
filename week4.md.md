@@ -9,10 +9,23 @@ div ~ p {} /* 選擇在div之後與div同級的p */
 </style>
 ```
 ## 溢出
-
 overflow: <br>
 visible - 可見(預設)<br>
 hidden - 隱藏、不可見<br>
 scroll - 添加了滾動條以查看其餘內容<br>
 auto- 類似scroll，但僅在必要時添加滾動條<br>
 補充:還有屬性 overflow-x 及 overflow-y ，分別決定橫向超出及縱向超出時的處理方式
+
+## 浮動
+float:<br>
+left -元素浮動到其容器的左側<br>
+right -元素浮動在其容器的右側<br>
+none-元素不會浮動（將顯示在文本中剛出現的位置）。這是默認值<br>
+inherit -元素繼承其父級的float值<br>
+補充 : div本來是上下堆疊，用了左右浮動後變左右堆疊<br>
+clear:<br>
+none - 允許兩面都浮動。這是默認值<br>
+left - 左側不允許有浮動元素<br>
+right - 右側不允許有浮動元素<br>
+both - 左側或右側均不允許使用浮動元素<br>
+inherit - 元素繼承其父元素的清除值

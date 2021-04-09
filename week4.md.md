@@ -66,4 +66,36 @@ a:active {
 }
 </style>
 ```
-其中link、visited等可用在其他元素，如div上。
+其中hover可用在其他元素，如div上。<br>
+補充:hover需在link、visited後，active需在hover後。
+```html
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+p {
+  display: none;
+  background-color: yellow;
+  padding: 20px;
+}
+
+div:hover p {
+  display: block;
+}
+</style>
+</head>
+<body>
+
+<div>Hover over me to show the p element
+  <p>Tada! Here I am!</p>
+</div>
+
+</body>
+</html>
+```
+hover的應用。
+* :first-child 為偽類，選擇第一個。
+```html
+p:first-child {} /* 文本中第一個<p> */
+p i:first-child {} /* 每個<p>後第一個<i> */
+```

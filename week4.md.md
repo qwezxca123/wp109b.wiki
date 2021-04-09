@@ -42,7 +42,7 @@ inherit - 元素繼承其父元素的清除值<br><br>
 <span style = "display:block;"> abc </span> /* 獨立，單獨佔據橫排 */
 <span style = "display:inline-block;"> abc </span> /* 塊狀，在行中佔據位置(設置寬度更清楚) */
 ```
-## Anchor Pseudo-classes(下方html來自week3.md)
+## Anchor Pseudo-classes(偽類)(下方html來自week3.md)
 ```html
 <style>
 /* 沒點過的連結 */
@@ -94,8 +94,13 @@ div:hover p {
 </html>
 ```
 hover的應用。
-* :first-child 為偽類，選擇第一個。
+* :first-child 選擇第一個元素。
 ```html
 p:first-child {} /* 文本中第一個<p> */
 p i:first-child {} /* 每個<p>後第一個<i> */
 ```
+* :lang() 選擇語言為()中的元素。()內不需雙引號。
+## Pseudo-elements(偽元素)
+* ::first-line 選擇第一行
+* ::first-letter 選擇第一個字母
+* ::before 搭配content:在元素前插入元素

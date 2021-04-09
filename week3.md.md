@@ -212,3 +212,38 @@ div.ex2 {
 }
 ```
 設定max-width，元素將隨頁面變動，最大寬度固定，width則不論頁面大小，寬度都固定。
+## 位置
+```html
+position: static;/* 為靜態，預設狀態 */
+
+div.relative {
+  position: relative;
+  left: 30px;
+  border: 3px solid #73AD21;
+} /* 相對頁面位置，相對左方30px距離。 */
+
+div.fixed {
+  position: fixed;
+  bottom: 0;
+  right: 0;
+  width: 300px;
+  border: 3px solid #73AD21;
+} /* 相對窗口位置，無論如何滾動頁面，元素都在窗口右下方。 */
+
+position: absolute; /* 用法同上，相對母體位置 */
+
+div.sticky {
+  position: -webkit-sticky; /* Safari瀏覽器使用需要，IE則不支援 */
+  position: sticky;
+  top: 0;
+  background-color: green;
+  border: 2px solid #4CAF50;
+} */ 當頁面滾動，元素觸碰到視窗上的相對位置時，將固定;當元素回到原來在頁面上位置時，將固定在頁面上。 */
+```
+## 物件重疊
+當物件重疊，
+```html
+z-index: -1;
+```
+此屬性值較高的物件，將在更上層。
+

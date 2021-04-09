@@ -118,3 +118,18 @@ a[target="_blank"] {
 ```html
 border-radius: 25px;
 ```
+
+## 過渡
+```html
+transition: width 2s, height 4s; /* 若此元素寬度變化，則用兩秒完成，高度則用4秒 */
+transition-delay: 1s; /* 元素屬性變化延遲一秒 */
+```
+## 過渡-變化曲線
+transition-timing-function:<br>
+ease - 指定一個過渡效果，從慢開始，然後是快速，然後是緩慢地結束（這是默認設置）<br>
+linear - 等速<br>
+ease-in - 開始較慢<br>
+ease-out - 結尾較慢<br>
+ease-in-out - 指定過渡效果，起點和終點較慢<br>
+cubic-bezier(n,n,n,n) - 讓您在三次貝塞爾曲線函數中定義自己的值<br>
+* 實測 ease 開頭較 ease-in-out 快

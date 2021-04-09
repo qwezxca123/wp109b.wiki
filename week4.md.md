@@ -10,7 +10,7 @@ div ~ p {} /* 選擇在div之後與div同級的p */
 ```
 ## 溢出
 
-overflow: 
+overflow: <br>
 visible - 可見(預設)<br>
 hidden - 隱藏、不可見<br>
 scroll - 添加了滾動條以查看其餘內容<br>

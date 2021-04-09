@@ -174,3 +174,4 @@ a:active {
 }
 </style>
 ```
+可修改color以外屬性，如background-color。

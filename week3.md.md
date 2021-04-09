@@ -248,9 +248,9 @@ z-index: -1;
 此屬性值較高的物件，將在更上層。
 ## 溢出(overflow)
 overflow:
-visible - 可見(預設)
-hidden - 隱藏、不可見
-scroll - 添加了滾動條以查看其餘內容
+visible - 可見(預設)<br>
+hidden - 隱藏、不可見<br>
+scroll - 添加了滾動條以查看其餘內容<br>
 auto- 類似scroll，但僅在必要時添加滾動條
 ## 組合器
 ```html

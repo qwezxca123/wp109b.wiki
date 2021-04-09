@@ -254,9 +254,11 @@ scroll - 添加了滾動條以查看其餘內容
 auto- 類似scroll，但僅在必要時添加滾動條
 ## 組合器
 ```html
+<style>
 div p {
   background-color: yellow;
 }
+</style>
 ```
 表在div中的p，不考慮中間是否有其他元素。
 # 筆記算期中成績，占總成績30%

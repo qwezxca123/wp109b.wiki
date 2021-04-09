@@ -42,3 +42,28 @@ inherit - 元素繼承其父元素的清除值<br><br>
 <span style = "display:block;"> abc </span> /* 獨立，單獨佔據橫排 */
 <span style = "display:inline-block;"> abc </span> /* 塊狀，在行中佔據位置(設置寬度更清楚) */
 ```
+## Anchor Pseudo-classes(下方html來自week3.md)
+```html
+<style>
+/* 沒點過的連結 */
+a:link {
+  color: red;
+}
+
+/* 點過的連結 */
+a:visited {
+  color: green;
+}
+
+/* 游標在上時 */
+a:hover {
+  color: hotpink;
+}
+
+/* 點選時 */
+a:active {
+  color: blue;
+}
+</style>
+```
+其中link、visited等可用在其他元素，如div上。

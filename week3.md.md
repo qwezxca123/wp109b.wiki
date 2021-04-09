@@ -20,7 +20,7 @@ p{}
 ```
 鎖定擁有屬性 class="p123" 的元素
 * 名有大小寫區別且不可以數字開頭
-* ``` <ul>及<ol>也可作選擇器 ```
+* ul 及 ol 也可作選擇器
 * Javascript只能收到id
 * 單個id選擇器在一個文件只能被使用一次
 * 可混搭，如:
@@ -176,3 +176,21 @@ a:active {
 </style>
 ```
 可修改color以外屬性，如background-color。
+## 列表樣式
+```html
+ul {
+    list-style-type:circle/square;
+    list-style-image: url('圖片網址');
+}
+ol {
+    list-style-type:upper-roman/lower-alpha;
+}
+```
+## 展示方式
+```html
+display: none; /* 不顯示 */
+         inline; /* 不換行 */
+         block; /* 獨立區塊，不允許其中存在其他塊元素 */
+```
+同樣為隱藏元素的```visibility: hidden;
+```仍會占用頁面

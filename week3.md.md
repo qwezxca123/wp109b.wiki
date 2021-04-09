@@ -192,8 +192,23 @@ display: none; /* 不顯示 */
          inline; /* 不換行 */
          block; /* 獨立區塊，不允許其中存在其他塊元素 */
 ```
-同樣為隱藏元素的
+補充:同樣為隱藏元素的
 ```html
 visibility: hidden;
 ```
 仍會占用頁面
+## 最大寬度和寬度
+```html
+div.ex1 {
+  width: 500px;
+  margin: auto;
+  border: 3px solid #73AD21;
+}
+
+div.ex2 {
+  max-width: 500px;
+  margin: auto;
+  border: 3px solid #73AD21;
+}
+```
+設定max-width，元素將隨頁面變動，最大寬度固定，width則不論頁面大小，寬度都固定。

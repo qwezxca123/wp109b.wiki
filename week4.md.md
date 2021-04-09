@@ -114,3 +114,7 @@ a[target="_blank"] {
   background-color: yellow;
 } /* 將target屬性為_blank的元素，背景色轉為黃色。 */
 ```
+## 圓角
+```html
+border-radius: 25px;
+```

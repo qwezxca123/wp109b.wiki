@@ -192,5 +192,5 @@ display: none; /* 不顯示 */
          inline; /* 不換行 */
          block; /* 獨立區塊，不允許其中存在其他塊元素 */
 ```
-同樣為隱藏元素的```visibility: hidden;
+同樣為隱藏元素的``` visibility: hidden;
 ```仍會占用頁面

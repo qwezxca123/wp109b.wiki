@@ -246,4 +246,16 @@ div.sticky {
 z-index: -1;
 ```
 此屬性值較高的物件，將在更上層。
-
+## 溢出(overflow)
+overflow:
+visible - 可見(預設)
+hidden - 隱藏、不可見
+scroll - 添加了滾動條以查看其餘內容
+auto- 類似scroll，但僅在必要時添加滾動條
+## 組合器
+```html
+div p {
+  background-color: yellow;
+}
+```
+表在div中的p，不考慮中間是否有其他元素。

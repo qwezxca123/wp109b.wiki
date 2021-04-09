@@ -28,4 +28,17 @@ none - 允許兩面都浮動。這是默認值<br>
 left - 左側不允許有浮動元素<br>
 right - 右側不允許有浮動元素<br>
 both - 左側或右側均不允許使用浮動元素<br>
-inherit - 元素繼承其父元素的清除值
+inherit - 元素繼承其父元素的清除值<br><br>
+
+* clearfix
+```html
+.clearfix {
+  overflow: auto;
+} /* 擁有屬性class="clearfix"的元素若內容超出則自動適應，有看到滾動條的風險! */
+```
+## inline、inline-block 與 block 區別
+```html
+<span style = "display:inline;"> abc </span> /* 在行中 */
+<span style = "display:block;"> abc </span> /* 獨立，單獨佔據橫排 */
+<span style = "display:inline-block;"> abc </span> /* 塊狀，在行中佔據位置(設置寬度更清楚) */
+```

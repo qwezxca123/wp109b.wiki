@@ -108,5 +108,5 @@ p i:first-child {} /* 每個<p>後第一個<i> */
 ```html
 a[target] {
   background-color: yellow;
-} /* 選擇背景色為黃的元素 */
+} /* 將擁有target屬性的元素，背景色轉為黃色。 */
 ```

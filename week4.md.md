@@ -104,3 +104,9 @@ p i:first-child {} /* 每個<p>後第一個<i> */
 * ::first-line 選擇第一行
 * ::first-letter 選擇第一個字母
 * ::before 搭配content:在元素前插入元素
+## 屬性選擇器
+```html
+a[target] {
+  background-color: yellow;
+} /* 選擇背景色為黃的元素 */
+```

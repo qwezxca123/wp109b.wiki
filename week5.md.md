@@ -4,7 +4,7 @@ document.getElementById('ID') | 定位 Id 為 ID 的元素<br><br>
 document.getElementById('ID').屬性 | 定位 Id 為 ID 的元素的屬性<br><br>
 document.getElementById('ID').屬性="A" | 令 Id 為 ID 的元素的屬性的值為A<br><br>
 document.getElementById('ID').style.屬性 = "A" |令 Id 為 ID 的元素的CSS屬性的值為A<br>
-補充:Javascript中用以修改CSS的屬性長的跟原CSS中屬性不同，例:CSS中font-size大小寫隨意，Javascript中則為fontSize，大小寫不可變。<br>
+補充:Javascript中用以修改CSS的屬性長的跟原CSS中屬性不同，例:CSS中font-size大小寫隨意，Javascript中則為fontSize，大小寫不可變。<br><br>
 例:
 ```html
 <!DOCTYPE html>
@@ -24,4 +24,24 @@ document.getElementById('ID').style.屬性 = "A" |令 Id 為 ID 的元素的CSS�
 
 </body>
 </html>
+```
+## 定義函式
+```html
+<!DOCTYPE html>
+<html>
+<head>
+<script>
+function myFunction() {
+  document.getElementById("demo").innerHTML = "Paragraph changed.";
+}
+</script>
+</head>
+<body>
+
+<p id="demo">A Paragraph.</p>
+
+<button type="button" onclick="myFunction()">Try it</button>
+
+</body>
+</html> 
 ```

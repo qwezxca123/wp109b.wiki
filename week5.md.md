@@ -45,7 +45,7 @@ function myFunction() {
 </body>
 </html> 
 ```
-```HTML
+```JS
 function star(a) {
     for(var i=0;i<a;i++) console.log("*")
 }

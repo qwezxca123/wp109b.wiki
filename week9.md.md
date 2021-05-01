@@ -24,7 +24,14 @@ n= 3  a= [ 4, 2, 1 ]
 var dic = {'蘋果' : 'apple','糖果' : 'candy'}
 
 console.log(dic.蘋果)
+
+console.log(dic['糖果'])
 ```
 ```
 apple
+candy
 ```
+
+## deno.args()
+將字串以""為斷點，放入陣列
+##

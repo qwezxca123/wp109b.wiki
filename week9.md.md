@@ -1,1 +1,18 @@
 # 第九週(Javascript 字典及物件)
+
+## function 注意
+函數中"陣列"會直接被改變 例:
+```js
+function modify(num, array) {
+  num = num + 1;
+  array[0] = array[0] + 1;    
+}
+
+var n=3, a=[3,2,1];
+
+modify(n, a);
+
+console.log("n=", n, " a=", a);
+```
+
+## 

@@ -19,3 +19,13 @@ class Circle {           /* 設定一類物件:圓 */
 }
 ```
 注意在js中，另陣列b = 陣列a，陣列b改變，a也會同步，反之亦然。
+
+## 繼承(extends)
+```js
+class A
+{
+}
+class B extends A (B為A的子類別)
+{
+}
+```

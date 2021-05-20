@@ -7,5 +7,5 @@
 ## [第五週(JS/常用)](week5.md)
 ## [第八週(JS/for/字串)](week8.md)
 ## [第九週(JS/字典)](week9.md)
-## [第十週](week10.md)
+## [第十週(JS/物件)](week10.md)
 ## [第十一週](week11.md)

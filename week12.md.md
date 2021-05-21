@@ -9,7 +9,8 @@ window.open() 開新視窗，()內可放網址
 window.close() 關掉視窗，只能關閉由JS自己打開的
 window.moveTo() 移動視窗，只能移動由JS自己打開的
 window.resizeTo() 重設視窗大小，只能設定由JS自己打開的
-
+</pre>
+<pre>
 取得網頁長寬用↓
 document.documentElement.clientHeight
 document.documentElement.clientWidth

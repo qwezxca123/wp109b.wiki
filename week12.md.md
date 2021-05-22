@@ -84,5 +84,5 @@ document.createElement(element)	創建元素
 document.removeChild(element) 刪除元素
 document.appendChild(element) 添加元素
 document.replaceChild(new, old)	替換元素
-document.write(text) 在html中寫上text
+document.write(text) 在html中寫上text(在已存在網頁使用會導致頁面清空)
 </pre>

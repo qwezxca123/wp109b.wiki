@@ -1,7 +1,7 @@
 # 第十二週
 ## [上課網頁](https://www.w3schools.com/js/default.asp)
 ## 瀏覽器物件模型 ( Browser Object Model ; BOM )
-# window
+## window
 <pre>
 window.innerHeight 瀏覽器內緣高度
 window.innerWidth 瀏覽器內緣寬度
@@ -17,4 +17,14 @@ document.documentElement.clientWidth
 or
 document.body.clientHeight
 document.body.clientWidth
+</pre>
+## screen
+<pre>
+常用
+screen.width
+screen.height
+screen.availWidth
+screen.availHeight
+screen.colorDepth
+screen.pixelDepth
 </pre>

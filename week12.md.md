@@ -67,7 +67,9 @@ c = setTimeout(a,b);
 clearTimeout(c);
 </pre>
 ## Cookies(類似快取)
+<pre>
 document.cookie = " ";
+</pre>
 # 文件物件模型 ( Document Object Model ; DOM )
 ## Find Element
 <pre>

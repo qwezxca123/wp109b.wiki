@@ -86,3 +86,21 @@ document.appendChild(element) 添加元素
 document.replaceChild(new, old)	替換元素
 document.write(text) 在html中寫上text(在已存在網頁使用會導致頁面清空)
 </pre>
+## 更改元素CSS
+<pre>
+document.getElementById().style.??? = "" ; ???如寬度、字型等屬性
+</pre>
+## 事件
+<pre>
+onclick 點擊
+onload 進入頁面
+onunload 離開頁面
+onchange 內容改變
+onmouseover 游標移入
+onmouseout 游標移出
+onmousedown 按著左鍵
+onmouseup 放開左鍵
+
+document.getElementById("a").addEventListener("click", b); 添加"被點擊時執行b"到a,此方法可添加多個函式
+document.getElementById("a").removeEventListener("click", b); 移除上方指令
+</pre>

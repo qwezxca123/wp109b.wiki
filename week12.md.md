@@ -1,6 +1,6 @@
 # 第十二週
 ## [上課網頁](https://www.w3schools.com/js/default.asp)
-## 瀏覽器物件模型 ( Browser Object Model ; BOM )
+# 瀏覽器物件模型 ( Browser Object Model ; BOM )
 ## window
 <pre>
 window.innerHeight 瀏覽器內緣高度
@@ -53,4 +53,28 @@ window.prompt() 問題及輸入
 用法:
 var a;
 a = window.prompt("answer")
+
+補充:"\n"為換行
 </pre>
+## JavaScript Timing Events
+setTimeout(a,b) b毫秒後執行a
+setInterval(a,b) 同上 但重複執行
+
+clearTimeout() 停止計時
+用法:
+c = setTimeout(a,b);
+clearTimeout(c);
+## Cookies(類似快取)
+document.cookie = " ";
+# 文件物件模型 ( Document Object Model ; DOM )
+## Find Element
+document.getElementById()
+document.getElementsByClassName()[] 取得陣列，[]中為索引值
+document.getElementsByTagName()[]
+document.querySelectorAll("p.intro") 取得class為intro的<p>
+## 更改html(也可用更改innerHTML的方式)
+document.createElement(element)	創建元素
+document.removeChild(element) 刪除元素
+document.appendChild(element) 添加元素
+document.replaceChild(new, old)	替換元素
+document.write(text) 在html中寫上text

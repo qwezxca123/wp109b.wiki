@@ -104,3 +104,16 @@ onmouseup 放開左鍵
 document.getElementById("a").addEventListener("click", b); 添加"被點擊時執行b"到a,此方法可添加多個函式
 document.getElementById("a").removeEventListener("click", b); 移除上方指令
 </pre>
+## Navigation
+<pre>
+上級為parent
+下級為child
+Text也是node
+
+parentNode 取得上級
+childNodes[i] 取得第i個子級
+firstChild 取得第一個子級
+lastChild 取得最後一個子級
+nextSibling 下一個同級
+previousSibling
+</pre>

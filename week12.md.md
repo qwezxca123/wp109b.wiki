@@ -117,3 +117,16 @@ lastChild 取得最後一個子級
 nextSibling 下一個同級
 previousSibling 上一個同級
 </pre>
+## nodevalue
+對<>節點為null<br>
+對文字節點為文字本身<br>
+對屬性節點為屬性狀態
+## nodeType
+node | Type
+--- | ---
+元素 | 1
+屬性 | 2
+文字 | 3
+備註 | 8
+文件 | 9
+文件類型標記 | 10

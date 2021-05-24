@@ -115,5 +115,5 @@ childNodes[i] 取得第i個子級
 firstChild 取得第一個子級
 lastChild 取得最後一個子級
 nextSibling 下一個同級
-previousSibling
+previousSibling 上一個同級
 </pre>

@@ -109,13 +109,18 @@ document.getElementById("a").removeEventListener("click", b); 移除上方指令
 上級為parent
 下級為child
 Text也是node
-
+</pre>
+<pre>
 parentNode 取得上級
 childNodes[i] 取得第i個子級
 firstChild 取得第一個子級
 lastChild 取得最後一個子級
 nextSibling 下一個同級
 previousSibling 上一個同級
+</pre>
+<pre>
+appendChild(a) 加入子節點(a)
+replaceChild(a,b) 用子節點a替換掉b
 </pre>
 ## nodevalue
 對<>節點為null<br>
@@ -130,3 +135,8 @@ node | Type
 備註 | 8
 文件 | 9
 文件類型標記 | 10
+## node
+<pre>
+document.createElement("") 創建元素節點，""中為元素種類
+document.createTextNode("") 創建文字節點，""中為文字內容
+</pre>

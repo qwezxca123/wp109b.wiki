@@ -16,5 +16,5 @@ c.fillRect(x,y,a,b);		從(x,y)畫長寬為(b,a)的方形
 c.strokeStyle = "black";	
 c.lineWidth = 5;		設定筆寬
 c.arc(x,y,r,0,p);		從(x,y)畫半徑為r的弧，p為以圓周率表角度，兩個pi為一個圓
-c.stroke();
+c.stroke();			完成
 </pre>

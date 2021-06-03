@@ -10,4 +10,4 @@
 ## [第十週(JS/物件)](week10.md)
 ## 第十一週(期末作業講解/應用展示)
 ## [第十二週(BOM/DOM)](week12.md)★★★★
-## [第十三週](week13.md)
+## [第十三週(Storage/Canvas)](week13.md)
